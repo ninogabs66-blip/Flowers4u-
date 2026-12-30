@@ -1,19 +1,27 @@
 # flowers4u 🌷
 
-A tiny interactive pixel-art bouquet maker. Choose a bouquet, personalize the gift tag, and export the animated reveal as a GIF.
+A modular pixel-art bouquet maker. Choose a bouquet, personalize its gift tag, and export the animated reveal as a GIF.
 
-## Run locally
+## Project structure
 
-Open `index.html` in a modern browser. The GIF export uses the gif.js library from cdnjs, so an internet connection is needed for GIF encoding.
+- `index.html` — page markup and app entry point.
+- `src/app.js` — app initialization and animation loop.
+- `src/components/` — reusable bouquet canvas and controls.
+- `src/themes/` — bouquet palettes and style definitions.
+- `src/utils/` — GIF export helper.
+- `src/styles/` — global styling.
+
+## Run
+
+Open `index.html` in a modern browser or publish the repository with GitHub Pages. GIF export loads gif.js from cdnjs, so an internet connection is required.
 
 ## Features
 
-- Four bouquet styles: sunny daisies, pink roses, spring tulips, and mixed flowers.
+- Four bouquet styles and centralized theme palettes.
 - Editable message tag and sender line.
-- Animated tag reveal and replay button.
-- Surprise-me option.
-- Download the bouquet animation as `flowers4u-bouquet.gif`.
+- Animated tag reveal, replay, and surprise-me controls.
+- Download as an animated GIF.
 
 ## GitHub Pages
 
-In the repository's **Settings → Pages**, choose **Deploy from a branch**, select `main` and `/ (root)`, then save. The site will be published at the repository's GitHub Pages URL once deployment finishes.
+Go to **Settings → Pages**, choose **Deploy from a branch**, select `main` and `/ (root)`, then save.
