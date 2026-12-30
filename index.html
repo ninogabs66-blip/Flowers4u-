@@ -71,7 +71,7 @@ function draw(t,elapsed=0){
  ctx.fillStyle='#a45c72';ctx.textAlign='center';ctx.font='bold 12px Georgia';let msg=message.value.trim()||'just for you ♡';if(msg.length>22)msg=msg.slice(0,21)+'…';ctx.fillText(msg,0,-1);
  ctx.font='10px Georgia';ctx.fillStyle='#987783';ctx.fillText(signature.value.trim()||'with love',0,17);ctx.restore()}
 }
-function animate(){const now=performance.now();draw(now-start,now-revealAt);requestAnimationFrame(animate)}
+function animate(){const now=performance.now();draw(now-start,now-start);requestAnimationFrame(animate)}
 function replay(){revealAt=performance.now()-start;start=performance.now();status.textContent='';}
 bouquet.addEventListener('change',()=>draw(0,2400));message.addEventListener('input',()=>draw(0,2400));signature.addEventListener('input',()=>draw(0,2400));
 document.getElementById('play').addEventListener('click',()=>{start=performance.now();revealAt=0;status.textContent='Enjoy your little flower surprise!'});
